@@ -297,6 +297,26 @@ section{
     margin-bottom: 4rem;
 }
 
+.section-wide {
+    max-width: 65%;
+}
+
+.section-wide table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.section-wide th,
+.section-wide td {
+    padding: 0.75rem 1rem 0.75rem 0;
+    border-bottom: 1px solid var(--neutral-400);
+    vertical-align: top;
+}
+
+.section-wide th {
+    text-align: left;
+}
+
 .btn {
     display: inline-flex;
     align-items: center;
