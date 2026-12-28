@@ -16,31 +16,54 @@
 
     <section>
         <h2 class="heading-md fw-light">Git</h2>
-        <p>
-            Normalerweise speicherst du eine Datei, und die alte Version ist weg. In Git ist das anders. Wenn du an einem Projekt arbeitest, machst du immer wieder kleine „Fotos“ vom aktuellen Stand. Diese Fotos nennt man Commits. So kannst du jederzeit zurückgehen und sehen, wie dein Projekt zu einem früheren Zeitpunkt aussah. Es ist, als hättest du eine Zeitmaschine für deinen Code!
-        </p>
-    </section>
-
-
-    <section>
-        <p>
-            Stell dir vor du packst einen Karton zum Verschicken:
-        </p>
         <ul>
-            <li><strong>Deine Dateien</strong> = die Sachen die in der Wohnung rumliegen</li>
+            <li><strong>Git</strong> ist ein Programm auf deinem Mac. Es speichert Zwischenstände deines Projekts.</li>
             <li>
-                <strong>Stage</strong> = der Karton, in den du Sachen reinlegst, bevor du ihn abschickst
+                <strong>GitHub</strong> ist die Website, auf der eine Kopie davon liegt.
             </li>
-            <li><strong>Commit</strong> = den Karton zukleben und beschriften oder anders gesagt: den aktuellen Stand deines Projekts speichern
-            </li>
-            <li>
-                <strong>Commit message </strong> = die Beschriftung auf dem Karton, damit du später weißt, was drin ist (also eine kurze Erklärung, was du geändert hast)
+            <li><strong>Ein Repository</strong>ist dein Projektordner samt seiner Geschichte.
             </li>
             <li>
-                <strong>Push</strong> = den Karton zur Post bringen, damit er auf die Reise geht (also deine Änderungen auf GitHub hochladen)
+                <strong>Ein Commit </strong> ist ein gespeicherter Zwischenstand mit einer kurzen Notiz.
             </li>
+        
         </ul>
     </section>
+
+    <section>
+<table>
+  <thead>
+    <tr>
+      <th>Schritt</th>
+      <th>Befehl</th>
+      <th>Ergebnis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Datei ändern und speichern</td>
+      <td>Cmd + S</td>
+      <td>Git sieht eine offene Änderung</td>
+    </tr>
+    <tr>
+      <td>Für den Commit auswählen</td>
+      <td><code>git add README.md</code></td>
+      <td>Änderung ist vorgemerkt</td>
+    </tr>
+    <tr>
+      <td>Commit machen</td>
+      <td><code>git commit -m "..."</code></td>
+      <td>Stand ist in der Geschichte, auf deinem Mac</td>
+    </tr>
+    <tr>
+      <td>Hochladen</td>
+      <td><code>git push</code> oder Sync Changes</td>
+      <td>Commit ist auf GitHub</td>
+    </tr>
+  </tbody>
+</table>
+</section>
+  
 
 
     <section>
